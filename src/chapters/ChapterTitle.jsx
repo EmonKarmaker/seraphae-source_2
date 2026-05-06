@@ -124,7 +124,7 @@ export default function ChapterTitle({ onComplete }) {
   return (
     <div
       ref={stageRef}
-      className="page-stage lantern-cursor"
+      className={`page-stage ${triggered ? '' : 'lantern-cursor'}`}
       style={{
         background:
           'radial-gradient(ellipse at center, #0a0805 0%, #050302 100%)',

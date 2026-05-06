@@ -63,7 +63,13 @@ export default function ChapterTwoLights({ onComplete }) {
   }, [hasMoved]);
 
   return (
-    <div className="page-stage" style={{ background: '#000', cursor: 'none' }}>
+    <div
+      className="page-stage"
+      style={{
+        background: '#000',
+        cursor: phase === PHASES.EMPTY ? 'default' : 'none',
+      }}
+    >
       <Canvas
         camera={{ position: [0, 1.6, 0], fov: 65, near: 0.1, far: 80 }}
         gl={{
